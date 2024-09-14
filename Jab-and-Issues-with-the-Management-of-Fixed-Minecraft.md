@@ -1,22 +1,19 @@
-# Jab and Issues with the Management of Fixed Minecraft
-
 For several reasons, primarily related to green_jab's actions and opinions, many members of staff and contributors to the project have decided to leave Fixed Minecraft and fork it, creating our own project. A list of members who are participating in this fork is provided below.
 
 As a community, we aim to be as inclusive as we can, and sometimes this requires excluding some people who are not being welcoming to others.  
 Many of the people in this community are themselves trans or queer, and we will not tolerate any hate towards those who are.
 
-The future home of the forked project is located at [Team-Symphony](https://github.com/Team-Symphony) on GitHub.  
-The discord server for the project can also be joined here: [__https://dsc.gg/symphony-mc__](https://dsc.gg/symphony-mc)
+The future home of the forked project is located at [Team Symphony](https://github.com/Team-Symphony) on GitHub.  
+The Discord server for the project can also be joined here: [https://dsc.gg/symphony-mc](https://dsc.gg/symphony-mc) or [https://discord.gg/hTTPbbnRGG](https://discord.gg/hTTPbbnRGG)
 
-::: info
-We **DO NOT** have any issue with those who are religious or hold religious beliefs. It only becomes an issue when you attempt to force said religious beliefs onto everyone else and use the religious beliefs to justify hate.
+> [!NOTE]
+> We **DO NOT** have any issue with those who are religious or hold religious beliefs. It only becomes an issue when you attempt to force said religious beliefs onto everyone else and use the religious beliefs to justify hate.
 
-:::
+> [!WARNING]
+> Do **NOT** harass anyone over this. This document is only intended to inform, not to stir up hate. Harassment isn't beneficial and won't go anywhere.
 
 ## Signatures
-
 This is a list of people who are participating in the fork and have signed off on this document.
-
 - solonovamax
 - Sienna
 - Trigam
@@ -26,35 +23,33 @@ This is a list of people who are participating in the fork and have signed off o
 - Veltarden
 - czfpdf
 
-Contact [solonovamax](https://discord.com/users/195735703726981120) on discord if you would like your name added to this list.
+Contact us on Discord if you would like your name added to this list.
 
-## TL;DR
+## To Jab
+Although this may seem like an attack on you personally, that is not our goal. If you're willing to improve and change, we are more than happy to bring you back into our community. We are not looking to vilify you or make you out to be a bad person. Currently, however, we do not feel that you are fit to lead our community or to be a figurehead of our community.
 
+---
+
+# TL;DR
 - Jab has a history of bad actions
   - Transphobia/Queerphobia
   - Some other concerning things
 - Jab is currently mismanaging the project 
   - Combative and difficult to work with, not open to suggestions
-  - Not properly moderating transphobia and queerphobia in the discord server, as well as promoting it himself.
+  - Not properly moderating transphobia and queerphobia in the Discord server, as well as promoting it himself.
   - Ego getting in the way of the project
 
-Because of this, we are going to be forking Fixed Minecraft and will be producing our own mod.
+---
 
-## To Jab
+# Bigotry
+There are currently persistent issues of transphobia, homophobia, and queerphobia from Jab and several other members. We will not tolerate bigotry of any kind or any tolerance of bigotry. The Minecraft community in general is very inclusive and many of the team who worked on Fixed Minecraft are LGBTQ+.
 
-Although this may seem like an attack on you personally, that is not our goal. If you're willing to improve and change, we are more than happy to bring you back into our community. We are not looking to vilify you or make you out to be a bad person.  
-However, currently, we do not feel that you are fit to lead our community or to be a figurehead of our community.
+## WaveTech
+> [!NOTE]
+> WaveTech is a popular Minecraft server centered around technical Minecraft. When referring to WaveTech, we are referring to the community's Discord server.
 
-## Transphobia, Homophobia, and General Queerphobia
-
-There are currently persistent issues of transphobia and general queerphobia. The Minecraft community is an extremely inclusive community, and this is not something that we will tolerate, especially as many of the members of the team working on Fixed Minecraft are themselves trans or queer.
-
-### WaveTech
-
-During pride month of 2024, Jab posted several incredibly insensitive, transphobic, and generally queerphobic messages in the WaveTech discord server. WaveTech is a discord server centered around technical Minecraft.  
-For some of the messages, we cannot get screenshots or links to them, as they were deleted. However, we can provide a transcription of some of them.
-
-We don't have some of the messages from what originally happened in the WaveTech server, however according to our research as well as contact with several people who were there at the time, this is what happened:
+During pride month of 2024, Jab posted several incredibly insensitive, transphobic, and queerphobic messages in the WaveTech Discord server.
+We don't have every message of what happened in the WaveTech Discord, due to them being deleted. However, we can provide transcriptions of some of them and can give a general rundown of the events thanks to several people who were there at the time and our own research.
 
 - During June of 2024, WaveTech, as many discord servers do, changed its server icon to include a pride flag.
 - In response to this, Jab posted a message in a private members-only chat in WaveTech server, Jab posted a message complaining about the icon change, as well as just some general queerphobia.
@@ -63,13 +58,11 @@ We don't have some of the messages from what originally happened in the WaveTech
 
 Although we do not have the original message sent in WaveTech, we do have some of the later messages, so it can give you an idea of the contents of the original message.
 
-#### Jab's 'Apology'
+---
 
-##### Message
-
-![](.attachments.1984596/Pasted%20image%2020240903104623%20%282%29.png)
-
-[Discord message](https://discord.com/channels/601161964688900117/726877872400105512/1247025479148634164)
+### Jab's 'Apology'
+#### [Discord message](https://discord.com/channels/601161964688900117/726877872400105512/1247025479148634164)
+![Jab's 'Apology'](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Wavetech.png)
 
 > To those involved in the recent drama, especially other Wave members and those of the LGBT community:
 >
@@ -89,18 +82,19 @@ Although we do not have the original message sent in WaveTech, we do have some o
 >
 > Green_Jab
 
-##### Dissection
+---
 
-There is quite a bit to this message, so we're going to break it down piece by piece.  
-Anything that is not necessarily super relevant will be skipped.
+#### Dissection
+
+There is quite a bit to this message, so we're going to break it down piece by piece. Anything that is not necessarily super relevant will be skipped.
+
+---
 
 > If I answer yes, then that would imply that I must also support Irreversible cosmetic surgery for children who are still not even aloud to drink or get tattoos, PRIDE parades and pre-school drag shows with their push of sexualised nudity onto minors who are yet to even learn what sex is. That I must be in support of MAPS (Minor attracted people) which is just another name for paedophiles, males entering dedicated female safe spaces like bathrooms and prisons, with nothing more than a wig, Workplace diversity quotas who hire based on who they have sex with, not necessarily their professional skills, and the control of language like calling people ‘birthing person’, which is incredibly offensive to biological women
 
-::: warn
-MAP means "Minor Attracted Person". It is a term created by pedophiles as an attempt to make it sound less bad.  
-Several times, these people have attempted to position themselves as part of the LGBTQ+ community. They are not, and never have been.
-
-:::
+> [!WARNING]
+> MAP means "Minor Attracted Person". It is a term created by pedophiles as an attempt to make it sound less bad.  
+> Several times, these people have attempted to position themselves as part of the LGBTQ+ community. They are not, and never have been.
 
 Here, Jab is insinuating that pride is about
 
