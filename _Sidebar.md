@@ -1,2 +1,3 @@
-# Jab and Issues with the Management of Fixed Minecraft
+# Outline
 - [Signatures](#signatures)
+- [Message to Jab](#to-jab)
