@@ -41,10 +41,13 @@ Although this may seem like an attack on you personally, that is not our goal. I
 ---
 
 # Bigotry
-###### ([Next Section >](#wavetech))
+<sub> ([Next Section >](#wavetech)) </sub>
+
 There are currently persistent issues of transphobia, homophobia, and queerphobia from Jab and several other members. We will not tolerate bigotry of any kind or any tolerance of bigotry. The Minecraft community in general is very inclusive and many of the team who worked on Fixed Minecraft are LGBTQ+.
 
 ## WaveTech
+<sub> ([< Previous Section](#bigotry) | [Next Section >](#fixed-minecraft)) </sub>
+
 > [!NOTE]
 > WaveTech is a popular Minecraft server centered around technical Minecraft. When referring to WaveTech, we are referring to the community's Discord server.
 
@@ -85,7 +88,6 @@ Although we do not have the original message sent in WaveTech, we do have some o
 ---
 
 #### Dissection
-
 There is quite a bit to this message, so we're going to break it down piece by piece. Anything that is not necessarily super relevant will be skipped.
 
 ---
@@ -235,6 +237,8 @@ Jab's response upon being questioned about the ban in the Fixed Minecraft server
 ---
 
 ## Fixed Minecraft
+<sub> ([< Previous Section](#wavetech) | [Next Section >](#general-difficulty-to-work-with)) </sub>
+
 There have been persistent issues of transphobia and queerphobia in the Fixed Minecraft Discord server, and Jab refuses to moderate it appropriately, instead allowing it to continue with no impediment. Additionally, he contributes to the transphobia/queerphobia himself.
 
 Although the following list of messages is not comprehensive, it should be representative.
@@ -308,6 +312,7 @@ The attempt to frame queer people and the queer movement in general as [ontologi
 ---
 
 # General Difficulty to Work with
+<sub> ([< Previous Section](#fixed-minecraft) | [Next Section >](#going-forward)) </sub>
 
 Above and beyond the transphobia and queerphobia, Jab is just generally difficult to work with. He is combative and not open to suggestions, and will post long diatribes on his opinion, as well as not particularly being open to suggestions from others.  
 His ego gets in the way too much in the project.
@@ -317,6 +322,7 @@ This is difficult to show examples of, as it is primarily based off of the feeli
 ---
 
 # Going Forward
+<sub> ([< Previous Section](#general-difficulty-to-work-with)) </sub>
 
 Due to all of these issues, we will be forking Fixed Minecraft and creating our own project based off of it.
 
