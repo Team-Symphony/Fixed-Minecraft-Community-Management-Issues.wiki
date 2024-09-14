@@ -41,6 +41,7 @@ Although this may seem like an attack on you personally, that is not our goal. I
 ---
 
 # Bigotry
+###### ([Next Section >](#wavetech))
 There are currently persistent issues of transphobia, homophobia, and queerphobia from Jab and several other members. We will not tolerate bigotry of any kind or any tolerance of bigotry. The Minecraft community in general is very inclusive and many of the team who worked on Fixed Minecraft are LGBTQ+.
 
 ## WaveTech
