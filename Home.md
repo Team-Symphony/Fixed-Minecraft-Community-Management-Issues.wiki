@@ -250,7 +250,7 @@ At some point, Jab brought up how he was banned from the WaveTech Discord. This 
 ---
 
 ## Fixed Minecraft
-<sub> ([< Previous Section](#wavetech) | [Next Section >](#general-difficulty-to-work-with)) </sub>
+<sub> ([< Previous Section](#wavetech) | [Next Section >](#dms)) </sub>
 
 There have been persistent issues of transphobia and queerphobia in the Fixed Minecraft Discord server, and Jab refuses to moderate it appropriately, instead allowing it to continue with no impediment. Additionally, he contributes to the transphobia/queerphobia himself.
 
@@ -281,6 +281,11 @@ Although the following list of messages is not comprehensive, it should be repre
 > someone can have homosexual temptations without giving into them
 
 ---
+
+## DMs
+<sub> ([< Previous Section](#fixed-minecraft) | [Next Section >](#difficult-to-work-with)) </sub>
+
+Some of us have sent DMs to Jab over concerns with his behavior and in order to get insight. These DMs, to say the least, have been very troubling.
 
 ### Stance on LGBTQ+
 <sub> ([< Previous Message](#encouraging-staying-in-the-closet)) </sub>
@@ -334,8 +339,8 @@ The attempt to frame queer people and the queer movement in general as [ontologi
 
 ---
 
-# General Difficulty to Work with
-<sub> ([< Previous Section](#fixed-minecraft) | [Next Section >](#going-forward)) </sub>
+# Difficulty to Work With
+<sub> ([< Previous Section](#dms) | [Next Section >](#going-forward)) </sub>
 
 Above and beyond the transphobia and queerphobia, Jab is just generally difficult to work with. He is combative and not open to suggestions, and will post long diatribes on his opinion, as well as not particularly being open to suggestions from others.  
 His ego gets in the way too much in the project.
