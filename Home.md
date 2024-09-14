@@ -1,3 +1,4 @@
+# Jab and Issues with the Management of Fixed Minecraft
 For several reasons, primarily related to green_jab's actions and opinions, many members of staff and contributors to the project have decided to leave Fixed Minecraft and fork it, creating our own project. A list of members who are participating in this fork is provided below.
 
 As a community, we aim to be as inclusive as we can, and sometimes this requires excluding some people who are not being welcoming to others. Many of the people in this community are themselves trans or queer, and we will not tolerate any hate towards those who are.
