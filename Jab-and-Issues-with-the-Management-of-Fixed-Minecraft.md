@@ -50,7 +50,7 @@ There are currently persistent issues of transphobia, homophobia, and queerphobi
 During pride month of 2024, Jab posted several incredibly insensitive, transphobic, and queerphobic messages in the WaveTech Discord server.
 We don't have every message of what happened in the WaveTech Discord, due to them being deleted. However, we can provide transcriptions of some of them and can give a general rundown of the events thanks to several people who were there at the time and our own research.
 
-- During June of 2024, WaveTech, as many discord servers do, changed its server icon to include a pride flag.
+- During June of 2024, WaveTech, as many Discord servers do, changed its server icon to include a pride flag.
 - In response to this, Jab posted a message in a private members-only chat in WaveTech server, Jab posted a message complaining about the icon change, as well as just some general queerphobia.
 - In response to this, the WaveTech staff team did not appropriately moderate the situation, causing at least one member of the WaveTech server to leave.
 - Jab then also left the WaveTech server. Jab did later come back to post an ""apology"", before leaving again.
@@ -60,7 +60,7 @@ Although we do not have the original message sent in WaveTech, we do have some o
 ---
 
 ### Jab's 'Apology'
-#### [Discord message](https://discord.com/channels/601161964688900117/726877872400105512/1247025479148634164)
+#### [Message](https://discord.com/channels/601161964688900117/726877872400105512/1247025479148634164)
 ![Jab's 'Apology'](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Wavetech.png)
 
 > To those involved in the recent drama, especially other Wave members and those of the LGBT community:
@@ -138,13 +138,17 @@ Freedom of speech is not freedom of consequences for your speech. Free speech me
 Based on our communication with several of the members who were there, if you did attempt to apologize, it was not sufficient, and you are no longer on 'good terms' with them.  
 Additionally, if you did not want to cause all this fuss, then you shouldn't have said anything. Sometimes it is best to just see something you disagree with but not say anything.
 
+---
+
 #### Summary
 
 Overall, this is just not a good apology.  
 Jab continues to insist that he is righteous for what he said and refuses to admit that he was in the wrong.
 
-### Second 'Apology'
+---
 
+### Second 'Apology'
+#### Message
 Although we do not have access to the original message, and believe it to be deleted, we do have a text copy of the messages he sent after the apology.  
 Although we can't prove that it did come from jab, we hope that the rest of this document is sufficient proof for you to believe us.
 
@@ -181,10 +185,14 @@ Here is the message:
 >
 > If you don’t read all of this you are bibliophobic /s
 
+---
+
 #### Dissection
 
 There is quite a bit to this message, so we're going to break it down piece by piece.  
 Anything that is not necessarily super relevant will be skipped.
+
+---
 
 > If you didn’t want drama, the logo should never have changed in the first place. It’s practically inviting it, and if not me, then someone else. This is a minecraft discord, and if stayed that way without inviting politics into it, the only drama you would get would be minecraft related.
 
@@ -212,40 +220,46 @@ Growing up in an environment without any LGBTQ+ representation is not that uncom
 Here, Jab is openly admitting to joining a (in his words) christian 'cult'.  
 Typically, a 'cult' is not a *good* thing, nor a thing one should *want* to join.
 
+---
+
+### Response to being questioned about the ban
+At some point, Jab brought up how he was banned from the WaveTech Discord. This is response to being questioned.
 Jab's response upon being questioned about the ban in the Fixed Minecraft server:
 
-![](.attachments.1984596/Pasted%20image%2020240901154143.png)  
-[Discord message](%3Chttps://discord.com/channels/1215036085311373422/1215036092563329104/1259863668154437814%3E)
+#### [Message](%3Chttps://discord.com/channels/1215036085311373422/1215036092563329104/1259863668154437814%3E)
+![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Back%20to%20Minecraft.png)  
 
 > In short, 1. It’s was a discord server about technical minecraft, not gender/sexual identity, and I wanted to keep it that way. And 2. Have you seen any pride parades and other stuff the overall movement represents? I feel like the movement has overstepped its boundaries and is now causing more harm than good, especially with regard to children, and I didn’t want the minecraft server that I played on to associate itself with that. I guess you could say I’m an ally of the people, not the movement. Anyway. Back to minecraft
 
-## Fixed Minecraft Discord Server
+---
 
-There have been persistent issues of transphobia and queerphobia in the Fixed Minecraft discord server, and Jab refuses to moderate it appropriately, instead allowing it to continue with no impediment.
-
-Additionally, he will contribute, although loosely, to the transphobia/queerphobia himself.
+## Fixed Minecraft
+There have been persistent issues of transphobia and queerphobia in the Fixed Minecraft Discord server, and Jab refuses to moderate it appropriately, instead allowing it to continue with no impediment. Additionally, he contributes to the transphobia/queerphobia himself.
 
 Although the following list of messages is not comprehensive, it should be representative.
 
-![](.attachments.1984596/Pasted%20image%2020240903112159.png)[Discord message](https://discord.com/channels/1215036085311373422/1228143914926604379/1266161420391813170)
+---
+
+### [Message](https://discord.com/channels/1215036085311373422/1228143914926604379/1266161420391813170)
+![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Honza%20Side.png)
 
 > @honza572 I am on your side when it comes to this, but stop. Nothing good will come from this
 
-::: warn
-Honza is a member of the discord server who was repeatedly spreading LGBTQ+ hate and creating pointless 'debates' regarding those topics.
-
-:::
+> [!WARNING]
+> Honza is a member of the discord server who was repeatedly spreading LGBTQ+ hate and creating pointless 'debates' regarding those topics.
 
 ---
 
-![](.attachments.1984596/Pasted%20image%2020240903111706.png)[Discord message](https://discord.com/channels/1215036085311373422/1215036092563329104/1270616981002784778)
+### [Message](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Temptations.png)
+![](.attachments.1984596/Pasted%20image%2020240903111706.png)
 
 > someone can have homosexual temptations without giving into them
 
 ---
 
 In DMs, he was questioned regarding his stance on LGBTQ+ issues:  
-![](.attachments.1984596/Pasted%20image%2020240903111841.png)
+### Message
+![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/From%20a%20Biblical%20Perspective.png)
 
 > From a biblical perspective:  
 > I believe in God. I believe this God created everything, the universe, the earth and us. I believe He loves us and wants what's best for us. I believe He is good, and I believe He is just. Being our creator, He knows us. Both personally and as a part of humanity. He knows what is good for us and what is not good for us. He created us last, we are His masterpiece, created in His own image. When we first created us, after calling all of creation good, he called us very good. However this is when the devil started to play. Wanting to take God's place, he hated all that God called good, and us being very good he hates the most. Being created in God's own image, which means with spirit, since God is spirit, we have the ability to choose our own path, and we chose to follow the devil, who tempted us with things that we wanted, even though God told us not to, creating sin. No longer choosing God, we were thrown out of the presence of God as the world became hostile towards us.  
@@ -277,7 +291,9 @@ I am gong to avoid deconstructing this entire message, however there are two poi
 
 > People who align themselves with the pride movement call themselves tolerant, yet will be the first to be intolerant to anyone who doesn't fully agree to their beliefs.
 
-![](.attachments.1984596/Pasted%20image%2020240903113633.png)
+---
+
+![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/images/Paradox.png)
 
 > Give it a few decades until people stop being woke and actually wake up, and people will look at the pride flags of today with even more disgust than the nazi flag for all the horrors that came out of this age. Not because I consider queer people like the nazis, but because the movement itself, which is lead by the devil himself, has brainwashed and blinded people until they believe that right is wrong, good is bad, male is female, oppression is justice, trauma is joy, feelings is truth, love is hate and that God is dead.
 
@@ -296,5 +312,5 @@ Due to all of these issues, we will be forking Fixed Minecraft and creating our 
 
 As the project is licensed under the MIT license, this is entirely permitted and we are not violating any copyright laws.
 
-The future home of the project can be found at <https://github.com/Team-Symphony>.  
-You can also join our discord server here: [__https://dsc.gg/symphony-mc__](https://dsc.gg/symphony-mc)
+The future home of the forked project is located at [Team Symphony](https://github.com/Team-Symphony) on GitHub.  
+The Discord server for the project can also be joined here: [https://dsc.gg/symphony-mc](https://dsc.gg/symphony-mc) or [https://discord.gg/hTTPbbnRGG](https://discord.gg/hTTPbbnRGG)
