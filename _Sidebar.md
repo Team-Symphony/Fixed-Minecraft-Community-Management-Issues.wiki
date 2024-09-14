@@ -29,7 +29,7 @@
 				</li>
 				<li>
 					<details>
-						<summary><a href="#response-to-being-questioned-about-the-ban">Response to being questioned about the ban</a></summary>
+						<summary><a href="#response-to-being-questioned-about-the-ban">Response to Being Questioned About the Ban</a></summary>
 						<ul>
 							<li><a href="#message-2">Message</a></li>
 						</ul>
