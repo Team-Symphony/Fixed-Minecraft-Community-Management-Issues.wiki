@@ -287,6 +287,8 @@ Although the following list of messages is not comprehensive, it should be repre
 
 Some of us have sent DMs to Jab over concerns with his behavior and in order to get insight. These DMs, to say the least, have been very troubling.
 
+---
+
 ### Stance on LGBTQ+
 <sub> ([< Previous Message](#encouraging-staying-in-the-closet)) </sub>
 
