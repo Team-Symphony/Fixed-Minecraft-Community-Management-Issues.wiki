@@ -287,17 +287,24 @@ In DMs, he was questioned regarding his stance on LGBTQ+ issues:
 >
 > The mind that helped me look into minecraft and see all its flaws, is the same mind that has looked into this and see that this is far worse in every possible way. Give it a few decades until people stop being woke and actually wake up, and people will look at the pride flags of today with even more disgust than the nazi flag for all the horrors that came out of this age. Not because I consider queer people like the nazis, but because the movement itself, which is lead by the devil himself, has brainwashed and blinded people until they believe that right is wrong, good is bad, male is female, oppression is justice, trauma is joy, feelings is truth, love is hate and that God is dead. I could go on for far longer, bring up more points, explain these points in more detail. I could point you to others like jordan peterson, misha petrov and many others, I could point you to queer people who dislike the larger pride community like Amir Odom, Finding Sky and Blaire White. I just hope this is enough to roughly get my views across, to show that I am not unor mis-informed, and it's not some 'internalised homophobia' but a conclusion I have come to because of the faith I believe in, through logic and science and through the personal experiences I have had.
 
-I am gong to avoid deconstructing this entire message, however there are two points I want to address:
+---
 
-> People who align themselves with the pride movement call themselves tolerant, yet will be the first to be intolerant to anyone who doesn't fully agree to their beliefs.
+#### Dissection
+I am going to avoid deconstructing this entire message, however there are two points I want to address:
 
 ---
 
+> People who align themselves with the pride movement call themselves tolerant, yet will be the first to be intolerant to anyone who doesn't fully agree to their beliefs.
+
 ![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/images/Paradox.png)
+
+---
 
 > Give it a few decades until people stop being woke and actually wake up, and people will look at the pride flags of today with even more disgust than the nazi flag for all the horrors that came out of this age. Not because I consider queer people like the nazis, but because the movement itself, which is lead by the devil himself, has brainwashed and blinded people until they believe that right is wrong, good is bad, male is female, oppression is justice, trauma is joy, feelings is truth, love is hate and that God is dead.
 
 The attempt to frame queer people and the queer movement in general as [ontologically](https://www.thefreedictionary.com/ontologically) evil is an attempt at [demonizing the enemy](https://en.wikipedia.org/wiki/Demonizing_the_enemy), a common diversion tactic and moral fallacy.
+
+---
 
 # General Difficulty to Work with
 
@@ -305,6 +312,8 @@ Above and beyond the transphobia and queerphobia, Jab is just generally difficul
 His ego gets in the way too much in the project.
 
 This is difficult to show examples of, as it is primarily based off of the feeling contributors have across many different days rather than one specific message.
+
+---
 
 # Going Forward
 
