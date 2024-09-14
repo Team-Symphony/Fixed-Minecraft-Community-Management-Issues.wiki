@@ -64,7 +64,12 @@ Although we do not have the original message sent in WaveTech, we do have some o
 ---
 
 ### Jab's 'Apology'
+<sub> ([Next Message >](#second-apology)) </sub>
+
+<sub> ([Dissection](#dissection), [Summary](#summary)) </sub>
+
 #### [Message](https://discord.com/channels/601161964688900117/726877872400105512/1247025479148634164)
+
 ![Jab's 'Apology'](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Wavetech.png)
 
 > To those involved in the recent drama, especially other Wave members and those of the LGBT community:
@@ -151,6 +156,10 @@ Jab continues to insist that he is righteous for what he said and refuses to adm
 ---
 
 ### Second 'Apology'
+<sub> ([< Previous Message](#jabs-apology) | [Next Message >](#response-to-being-questioned-about-the-ban)) </sub>
+
+<sub> ([Dissection](#dissection-1)) </sub>
+
 #### Message
 Although we do not have access to the original message, and believe it to be deleted, we do have a text copy of the messages he sent after the apology.  
 Although we can't prove that it did come from jab, we hope that the rest of this document is sufficient proof for you to believe us.
@@ -226,8 +235,11 @@ Typically, a 'cult' is not a *good* thing, nor a thing one should *want* to join
 ---
 
 ### Response to being questioned about the ban
+<sub> ([< Previous Message](#second-apology) | [Next Message >](#siding-with-honza)) </sub>
+
+<sub> ([Dissection](#dissection-2)) </sub>
+
 At some point, Jab brought up how he was banned from the WaveTech Discord. This is response to being questioned.
-Jab's response upon being questioned about the ban in the Fixed Minecraft server:
 
 #### [Message](%3Chttps://discord.com/channels/1215036085311373422/1215036092563329104/1259863668154437814%3E)
 ![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Back%20to%20Minecraft.png)  
@@ -245,7 +257,10 @@ Although the following list of messages is not comprehensive, it should be repre
 
 ---
 
-### [Message](https://discord.com/channels/1215036085311373422/1228143914926604379/1266161420391813170)
+### Siding with Honza
+<sub> ([< Previous Message](#response-to-being-questioned-about-the-ban) | [Next Message >](#encouraging-staying-in-the-closet)) </sub>
+
+#### [Message](https://discord.com/channels/1215036085311373422/1228143914926604379/1266161420391813170)
 ![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Honza%20Side.png)
 
 > @honza572 I am on your side when it comes to this, but stop. Nothing good will come from this
@@ -255,12 +270,19 @@ Although the following list of messages is not comprehensive, it should be repre
 
 ---
 
-### [Message](https://discord.com/channels/1215036085311373422/1215036092563329104/1270616981002784778)
+### Encouraging Staying in the Closet
+<sub> ([< Previous Message](#siding-with-honza) | [Next Message >](#stance-on-lgbtq)) </sub>
+
+#### [Message](https://discord.com/channels/1215036085311373422/1215036092563329104/1270616981002784778)
+
 ![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Temptations.png)
 
 > someone can have homosexual temptations without giving into them
 
 ---
+
+### Stance on LGBTQ+
+<sub> ([< Previous Message](#encouraging-staying-in-the-closet)) </sub>
 
 In DMs, he was questioned regarding his stance on LGBTQ+ issues:  
 ### Message
