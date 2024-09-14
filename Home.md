@@ -235,7 +235,7 @@ Typically, a 'cult' is not a *good* thing, nor a thing one should *want* to join
 
 ---
 
-### Response to being questioned about the ban
+### Response to Being Questioned About the Ban
 <sub> ([< Previous Message](#second-apology) | [Next Message >](#siding-with-honza)) </sub>
 
 <sub> ([Dissection](#dissection-2)) </sub>
