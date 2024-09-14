@@ -1,7 +1,6 @@
 For several reasons, primarily related to green_jab's actions and opinions, many members of staff and contributors to the project have decided to leave Fixed Minecraft and fork it, creating our own project. A list of members who are participating in this fork is provided below.
 
-As a community, we aim to be as inclusive as we can, and sometimes this requires excluding some people who are not being welcoming to others.  
-Many of the people in this community are themselves trans or queer, and we will not tolerate any hate towards those who are.
+As a community, we aim to be as inclusive as we can, and sometimes this requires excluding some people who are not being welcoming to others. Many of the people in this community are themselves trans or queer, and we will not tolerate any hate towards those who are.
 
 The future home of the forked project is located at [Team Symphony](https://github.com/Team-Symphony) on GitHub.  
 The Discord server for the project can also be joined here: [https://dsc.gg/symphony-mc](https://dsc.gg/symphony-mc) or [https://discord.gg/hTTPbbnRGG](https://discord.gg/hTTPbbnRGG)
@@ -139,12 +138,12 @@ Freedom of speech is not freedom of consequences for your speech. Free speech me
 Based on our communication with several of the members who were there, if you did attempt to apologize, it was not sufficient, and you are no longer on 'good terms' with them.  
 Additionally, if you did not want to cause all this fuss, then you shouldn't have said anything. Sometimes it is best to just see something you disagree with but not say anything.
 
-##### Summary
+#### Summary
 
 Overall, this is just not a good apology.  
 Jab continues to insist that he is righteous for what he said and refuses to admit that he was in the wrong.
 
-#### Second 'Apology'
+### Second 'Apology'
 
 Although we do not have access to the original message, and believe it to be deleted, we do have a text copy of the messages he sent after the apology.  
 Although we can't prove that it did come from jab, we hope that the rest of this document is sufficient proof for you to believe us.
@@ -182,7 +181,7 @@ Here is the message:
 >
 > If you don’t read all of this you are bibliophobic /s
 
-##### Dissection
+#### Dissection
 
 There is quite a bit to this message, so we're going to break it down piece by piece.  
 Anything that is not necessarily super relevant will be skipped.
@@ -220,7 +219,7 @@ Jab's response upon being questioned about the ban in the Fixed Minecraft server
 
 > In short, 1. It’s was a discord server about technical minecraft, not gender/sexual identity, and I wanted to keep it that way. And 2. Have you seen any pride parades and other stuff the overall movement represents? I feel like the movement has overstepped its boundaries and is now causing more harm than good, especially with regard to children, and I didn’t want the minecraft server that I played on to associate itself with that. I guess you could say I’m an ally of the people, not the movement. Anyway. Back to minecraft
 
-### Fixed Minecraft Discord Server
+## Fixed Minecraft Discord Server
 
 There have been persistent issues of transphobia and queerphobia in the Fixed Minecraft discord server, and Jab refuses to moderate it appropriately, instead allowing it to continue with no impediment.
 
@@ -284,14 +283,14 @@ I am gong to avoid deconstructing this entire message, however there are two poi
 
 The attempt to frame queer people and the queer movement in general as [ontologically](https://www.thefreedictionary.com/ontologically) evil is an attempt at [demonizing the enemy](https://en.wikipedia.org/wiki/Demonizing_the_enemy), a common diversion tactic and moral fallacy.
 
-## General Difficulty to Work with
+# General Difficulty to Work with
 
 Above and beyond the transphobia and queerphobia, Jab is just generally difficult to work with. He is combative and not open to suggestions, and will post long diatribes on his opinion, as well as not particularly being open to suggestions from others.  
 His ego gets in the way too much in the project.
 
 This is difficult to show examples of, as it is primarily based off of the feeling contributors have across many different days rather than one specific message.
 
-## Going Forward
+# Going Forward
 
 Due to all of these issues, we will be forking Fixed Minecraft and creating our own project based off of it.
 
