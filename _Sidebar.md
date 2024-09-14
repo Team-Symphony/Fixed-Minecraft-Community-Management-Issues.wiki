@@ -1,3 +1,7 @@
+# Links
+- [Team Symphony](https://github.com/Team-Symphony)
+- [Discord](https://dsc.gg/symphony-mc)
+
 # Outline
 - [Signatures](#signatures)
 - [Message to Jab](#to-jab)
