@@ -285,7 +285,7 @@ Although the following list of messages is not comprehensive, it should be repre
 <sub> ([< Previous Message](#encouraging-staying-in-the-closet)) </sub>
 
 In DMs, he was questioned regarding his stance on LGBTQ+ issues:  
-### Message
+#### Message
 ![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/From%20a%20Biblical%20Perspective.png)
 
 > From a biblical perspective:  
