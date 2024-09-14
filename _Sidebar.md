@@ -2,7 +2,7 @@
 - [Signatures](#signatures)
 - [Message to Jab](#to-jab)
 ## [TL;DR](#tldr)
-### Bigotry
+### [Bigotry](#bigotry)
 <ul>
 	<li>
 		<details open>
@@ -78,3 +78,7 @@
 		</details>
 	</li>
 </ul>
+
+### [Difficult to Work With](#difficult-to-work-with)
+
+### [Going Forward](#difficult-to-work-with)
