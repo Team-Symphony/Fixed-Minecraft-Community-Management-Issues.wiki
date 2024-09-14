@@ -250,8 +250,8 @@ Although the following list of messages is not comprehensive, it should be repre
 
 ---
 
-### [Message](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Temptations.png)
-![](.attachments.1984596/Pasted%20image%2020240903111706.png)
+### [Message](https://discord.com/channels/1215036085311373422/1215036092563329104/1270616981002784778)
+![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/Temptations.png)
 
 > someone can have homosexual temptations without giving into them
 
