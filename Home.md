@@ -290,6 +290,8 @@ Some of us have sent DMs to Jab over concerns with his behavior and in order to 
 ### Stance on LGBTQ+
 <sub> ([< Previous Message](#encouraging-staying-in-the-closet)) </sub>
 
+<sub> ([Dissection](#dissection-2)) </sub>
+
 In DMs, he was questioned regarding his stance on LGBTQ+ issues:  
 #### Message
 ![](https://github.com/Team-Symphony/Fixed-Minecraft-Community-Management-Issues/blob/main/messages/From%20a%20Biblical%20Perspective.png)
