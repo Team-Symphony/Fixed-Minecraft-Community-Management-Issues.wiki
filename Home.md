@@ -339,7 +339,7 @@ The attempt to frame queer people and the queer movement in general as [ontologi
 
 ---
 
-# Difficulty to Work With
+# Difficult to Work With
 <sub> ([< Previous Section](#dms) | [Next Section >](#going-forward)) </sub>
 
 Above and beyond the transphobia and queerphobia, Jab is just generally difficult to work with. He is combative and not open to suggestions, and will post long diatribes on his opinion, as well as not particularly being open to suggestions from others.  
@@ -350,7 +350,7 @@ This is difficult to show examples of, as it is primarily based off of the feeli
 ---
 
 # Going Forward
-<sub> ([< Previous Section](#general-difficulty-to-work-with)) </sub>
+<sub> ([< Previous Section](#difficult-to-work-with)) </sub>
 
 Due to all of these issues, we will be forking Fixed Minecraft and creating our own project based off of it.
 
