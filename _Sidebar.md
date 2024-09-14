@@ -2,11 +2,11 @@
 - [Signatures](#signatures)
 - [Message to Jab](#to-jab)
 ### [TL;DR](#tldr)
-<details>
+<details open>
 	<summary><a href="#bigotry">Bigotry</a></summary>
 	<ul>
 		<li>
-			<details>
+			<details open>
 				<summary><a href="#wavetech">WaveTech</a></summary>
 				<ul>
 					<li>
